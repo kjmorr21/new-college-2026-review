@@ -1,0 +1,15 @@
+(function(){'use strict';
+ const key='nc-yir-2026-feedback-v1';
+ const status=document.getElementById('save-status');
+ const controls=[...document.querySelectorAll('[data-story],[data-note]')];
+ const allowed=new Set(['unreviewed','keep','revise','remove']);
+ let feedback={edition:2026,schemaVersion:1,stories:{}};
+ function show(text){status.textContent=text;const output=document.getElementById('feedback-json');if(output)output.value=JSON.stringify(feedback,null,2);}
+ function restore(){controls.forEach(el=>{const id=el.dataset.story||el.dataset.note;const item=feedback.stories[id]||{};el.value=el.dataset.story?(item.decision||'unreviewed'):(item.note||'');});}
+ function save(){try{localStorage.setItem(key,JSON.stringify(feedback));show('Feedback saved in this browser. Export a backup when you finish.');}catch(_){show('Browser storage is unavailable. Export your feedback before closing this page.');}}
+ try{const saved=JSON.parse(localStorage.getItem(key));if(saved&&saved.edition===2026&&saved.schemaVersion===1&&saved.stories&&typeof saved.stories==='object'&&!Array.isArray(saved.stories)){feedback=saved;restore();show('Your saved feedback has been restored.');}}catch(_){show('No saved feedback is available. You can still review and export notes.');}
+ show(status.textContent);
+ controls.forEach(el=>el.addEventListener('input',()=>{const id=el.dataset.story||el.dataset.note;const item=feedback.stories[id]||{};if(el.dataset.story)item.decision=el.value;else item.note=el.value;feedback.stories[id]=item;feedback.updatedAt=new Date().toISOString();save();}));
+ document.getElementById('export').addEventListener('click',()=>{const blob=new Blob([JSON.stringify(feedback,null,2)],{type:'application/json'});const url=URL.createObjectURL(blob);const a=document.createElement('a');a.href=url;a.download='new-college-2026-feedback.json';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);show('Feedback exported. Keep this file as your backup.');});
+ document.getElementById('import').addEventListener('change',async event=>{const file=event.target.files[0];if(!file)return;try{if(file.size>1024*1024)throw Error('Use a feedback file smaller than 1 MB.');const data=JSON.parse(await file.text());if(data.edition!==2026||data.schemaVersion!==1||!data.stories||typeof data.stories!=='object'||Array.isArray(data.stories))throw Error('Choose a 2026 feedback export from this review page.');const merged=JSON.parse(JSON.stringify(feedback));for(const el of controls.filter(x=>x.dataset.story)){const id=el.dataset.story;const item=data.stories[id];if(!item)continue;if(typeof item!=='object'||(item.decision&&!allowed.has(item.decision))||(item.note!=null&&typeof item.note!=='string'))throw Error('The feedback contains an invalid decision or note.');merged.stories[id]={decision:item.decision||'unreviewed',note:(item.note||'').slice(0,20000)};}feedback=merged;restore();save();show('Feedback imported and saved. Imported entries replace matching entries; other notes are kept.');}catch(error){show('Import failed: '+error.message);}finally{event.target.value='';}});
+}());

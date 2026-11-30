@@ -1,0 +1,239 @@
+[
+  {
+    "id": "aerose",
+    "files": [
+      {
+        "path": "aerose-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 42780
+      }
+    ],
+    "sourceUrl": "https://news.asu.edu/sites/default/files/2026-09/aeros02.gif",
+    "retrieved": "2026-11-30",
+    "rights": "Review use only; publication reuse approval pending.",
+    "transformation": "EXIF orientation, proportional resize and WebP compression. No generated or altered scene content.",
+    "creditStatus": "Caption and credit transcribed from the original ASU story; publication reuse requires confirmation."
+  },
+  {
+    "id": "dustieaim",
+    "files": [
+      {
+        "path": "dustieaim-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 25300
+      },
+      {
+        "path": "dustieaim-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 77926
+      },
+      {
+        "path": "dustieaim-1800.webp",
+        "width": 1800,
+        "height": 1200,
+        "bytes": 169040
+      }
+    ],
+    "sourceUrl": "https://news.asu.edu/sites/default/files/2026-06/20260618%20DUSTIEAIM%20443.jpg",
+    "retrieved": "2026-11-30",
+    "rights": "Review use only; publication reuse approval pending.",
+    "transformation": "EXIF orientation, proportional resize and WebP compression. No generated or altered scene content.",
+    "creditStatus": "Caption and credit transcribed from the original ASU story; publication reuse requires confirmation."
+  },
+  {
+    "id": "dustieaim-open-house",
+    "files": [
+      {
+        "path": "dustieaim-open-house-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 27816
+      },
+      {
+        "path": "dustieaim-open-house-1200.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 73332
+      }
+    ],
+    "sourceUrl": "https://news.asu.edu/sites/default/files/styles/block_image_16_9_lge/public/2026-11/asu-news-balloon-release.png?itok=cq144See",
+    "retrieved": "2026-11-30",
+    "rights": "Review use only; publication reuse approval pending.",
+    "transformation": "EXIF orientation, proportional resize and WebP compression. No generated or altered scene content.",
+    "creditStatus": "Caption and credit transcribed from the original ASU story; publication reuse requires confirmation."
+  },
+  {
+    "id": "appex",
+    "files": [
+      {
+        "path": "appex-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 56092
+      },
+      {
+        "path": "appex-1200.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 183236
+      }
+    ],
+    "sourceUrl": "https://news.asu.edu/sites/default/files/styles/block_image_16_9_lge/public/2026-05/DSC_1082-edit.jpg?itok=TU9O9QWH",
+    "retrieved": "2026-11-30",
+    "rights": "Review use only; publication reuse approval pending.",
+    "transformation": "EXIF orientation, proportional resize and WebP compression. No generated or altered scene content.",
+    "creditStatus": "Caption and credit transcribed from the original ASU story; publication reuse requires confirmation."
+  },
+  {
+    "id": "soil",
+    "files": [
+      {
+        "path": "soil-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 30148
+      },
+      {
+        "path": "soil-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 79090
+      },
+      {
+        "path": "soil-1800.webp",
+        "width": 1800,
+        "height": 1200,
+        "bytes": 160238
+      }
+    ],
+    "sourceUrl": "https://news.asu.edu/sites/default/files/2026-03/20260219%20%20Forensic%20Soil%20979.jpg",
+    "retrieved": "2026-11-30",
+    "rights": "Review use only; publication reuse approval pending.",
+    "transformation": "EXIF orientation, proportional resize and WebP compression. No generated or altered scene content.",
+    "creditStatus": "Caption and credit transcribed from the original ASU story; publication reuse requires confirmation."
+  },
+  {
+    "id": "pagan",
+    "files": [
+      {
+        "path": "pagan-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 38196
+      },
+      {
+        "path": "pagan-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 107380
+      },
+      {
+        "path": "pagan-1800.webp",
+        "width": 1800,
+        "height": 1200,
+        "bytes": 232532
+      }
+    ],
+    "sourceUrl": "https://news.asu.edu/sites/default/files/2026-05/20260518%20Eduardo%20Paga%CC%81n%20664.jpg",
+    "retrieved": "2026-11-30",
+    "rights": "Review use only; publication reuse approval pending.",
+    "transformation": "EXIF orientation, proportional resize and WebP compression. No generated or altered scene content.",
+    "creditStatus": "Caption and credit transcribed from the original ASU story; publication reuse requires confirmation."
+  },
+  {
+    "id": "rachlin",
+    "files": [
+      {
+        "path": "rachlin-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 18668
+      },
+      {
+        "path": "rachlin-1200.webp",
+        "width": 1200,
+        "height": 675,
+        "bytes": 44886
+      },
+      {
+        "path": "rachlin-1800.webp",
+        "width": 1800,
+        "height": 1013,
+        "bytes": 78570
+      }
+    ],
+    "sourceUrl": "https://news.asu.edu/sites/default/files/2026-11/Seth%20Rachlin%20at%20lecture.png",
+    "retrieved": "2026-11-30",
+    "rights": "Review use only; publication reuse approval pending.",
+    "transformation": "EXIF orientation, proportional resize and WebP compression. No generated or altered scene content.",
+    "creditStatus": "Caption and credit transcribed from the original ASU story; publication reuse requires confirmation."
+  },
+  {
+    "id": "erica",
+    "files": [
+      {
+        "path": "erica-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 41684
+      },
+      {
+        "path": "erica-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 122190
+      },
+      {
+        "path": "erica-1800.webp",
+        "width": 1800,
+        "height": 1200,
+        "bytes": 249430
+      }
+    ],
+    "sourceUrl": "https://news.asu.edu/sites/default/files/2026-05/IMG_0045%281%29.JPEG",
+    "retrieved": "2026-11-30",
+    "rights": "Review use only; publication reuse approval pending.",
+    "transformation": "EXIF orientation, proportional resize and WebP compression. No generated or altered scene content.",
+    "creditStatus": "Caption and credit transcribed from the original ASU story; publication reuse requires confirmation."
+  },
+  {
+    "id": "kimberley",
+    "files": [
+      {
+        "path": "kimberley-350.webp",
+        "width": 350,
+        "height": 359,
+        "bytes": 28816
+      }
+    ],
+    "sourceUrl": "https://news.asu.edu/sites/default/files/styles/half_width/public/2026-05/Screenshot-2026-05-04-at-2.47.02%E2%80%AFPM_0-cropped.jpg?itok=1MDQ4WWn",
+    "retrieved": "2026-11-30",
+    "rights": "Review use only; publication reuse approval pending.",
+    "transformation": "EXIF orientation, proportional resize and WebP compression. No generated or altered scene content.",
+    "creditStatus": "Caption and credit transcribed from the original ASU story; publication reuse requires confirmation."
+  },
+  {
+    "id": "pavandeep",
+    "files": [
+      {
+        "path": "pavandeep-640.webp",
+        "width": 640,
+        "height": 427,
+        "bytes": 34086
+      },
+      {
+        "path": "pavandeep-1200.webp",
+        "width": 1200,
+        "height": 800,
+        "bytes": 76334
+      }
+    ],
+    "sourceUrl": "https://news.asu.edu/sites/default/files/2026-04/260401%20Outstanding%20Grads%20-%20Pavandeep%20Basra-AES-641.jpg",
+    "retrieved": "2026-11-30",
+    "rights": "Review use only; publication reuse approval pending.",
+    "creditStatus": "Caption and credit transcribed from the original ASU story; publication reuse requires confirmation."
+  }
+]

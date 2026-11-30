@@ -1,0 +1,212 @@
+[
+  {
+    "path": ".gitignore",
+    "bytes": 41,
+    "sha256": "f491231ffb456b5f8dca8c5ba3b925a37185d4de5ee8fa3f9a6a7388f163b4af"
+  },
+  {
+    "path": ".nojekyll",
+    "bytes": 0,
+    "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+  },
+  {
+    "path": "README.md",
+    "bytes": 1764,
+    "sha256": "6ca16bf54b8dca44c851357fb2f26a523e58bb5664f0dc6212f6540e4e678a55"
+  },
+  {
+    "path": "aerose-640.webp",
+    "bytes": 42780,
+    "sha256": "69c4a73489a5b3774c9a8e7337be637be241e0b936090361915879391df74330"
+  },
+  {
+    "path": "appex-1200.webp",
+    "bytes": 183236,
+    "sha256": "afbf8bbaea1dc8e462025bfc763fa45bf35da4b9b19d3f8e020bc3f23d1c67c2"
+  },
+  {
+    "path": "appex-640.webp",
+    "bytes": 56092,
+    "sha256": "ca26094c9488181bb16c6d7bc2b7fdb25b80be8f1958910bb21717f18798389a"
+  },
+  {
+    "path": "asu-logo.png",
+    "bytes": 16846,
+    "sha256": "883a59d2b28f83129233057139c00b376ca350280ba7cb66c9c43b2f3388266f"
+  },
+  {
+    "path": "dustieaim-1200.webp",
+    "bytes": 77926,
+    "sha256": "69a63f7efec05b57eed826d9396b72e539de925fbeb2069210715070b3577243"
+  },
+  {
+    "path": "dustieaim-1800.webp",
+    "bytes": 169040,
+    "sha256": "8bbc9c80ca065a9d8b66848fac5a937778aba26c652ad190923f41d7575abb36"
+  },
+  {
+    "path": "dustieaim-640.webp",
+    "bytes": 25300,
+    "sha256": "b9d684b68e32c6c00bc2665b905eb3c55a48e5d17207aef4f36f38cef8e9dfa5"
+  },
+  {
+    "path": "dustieaim-open-house-1200.webp",
+    "bytes": 73332,
+    "sha256": "eff8d202e9bec66b616567d047466d1d2680519a7180e96ce96dc5622d1bb779"
+  },
+  {
+    "path": "dustieaim-open-house-640.webp",
+    "bytes": 27816,
+    "sha256": "b2a856971bdc98ee6b8e264ebe623bd27b22bb689f178ffd53f0d509cd436022"
+  },
+  {
+    "path": "editorial-register.csv",
+    "bytes": 4975,
+    "sha256": "81e9195700cdaf05006bee1bdfef2ec611cca598549be7810719f5c55c04bb78"
+  },
+  {
+    "path": "erica-1200.webp",
+    "bytes": 122190,
+    "sha256": "7475d95d1bcebe58be65f195ee61cd5742b3192d346bca75e7da16f48d9d89fd"
+  },
+  {
+    "path": "erica-1800.webp",
+    "bytes": 249430,
+    "sha256": "47c7b1e617f5d62c7681001db3840fdc629d318c550df2fe4cbb2db0dc87a14e"
+  },
+  {
+    "path": "erica-640.webp",
+    "bytes": 41684,
+    "sha256": "9339e20c3ad032b2595d02810696d0801712feb7b894b186fbb1b7c6e3bafe1e"
+  },
+  {
+    "path": "holiday-card.html",
+    "bytes": 2032,
+    "sha256": "c0776edc184df881ca029f766ea168a3880390dec9cb418872bc469cfaad69cc"
+  },
+  {
+    "path": "image-sources.json",
+    "bytes": 7889,
+    "sha256": "93e903cbec3c367b9c609d4cd538890c51ee1eb8d9618c9195d41c6f767019c8"
+  },
+  {
+    "path": "index.html",
+    "bytes": 27612,
+    "sha256": "3c711e3324657e8889d3890cbfe16ed343a5858deb7249c7e6ea7d9c9f0db914"
+  },
+  {
+    "path": "kimberley-350.webp",
+    "bytes": 28816,
+    "sha256": "65feaf98a180700d597cb9c56a52d434254f17cf017b157d16015d464cd7b861"
+  },
+  {
+    "path": "nc-yir.css",
+    "bytes": 18580,
+    "sha256": "5f89911e47e8815bfd436e8a870b474d94714891fb85d4eb98db082cb367df87"
+  },
+  {
+    "path": "nc-yir.js",
+    "bytes": 4580,
+    "sha256": "d141f56b03583b0071683d9c4047905ae98a5859b8c237ed801319ca22d21b78"
+  },
+  {
+    "path": "pagan-1200.webp",
+    "bytes": 107380,
+    "sha256": "0a05a74df3a1403d18ba1109d80116654404ec9d8cb307d14a1b8fa7dd4b32ec"
+  },
+  {
+    "path": "pagan-1800.webp",
+    "bytes": 232532,
+    "sha256": "5dff5e34be1f6a9d580bcef5ec668e44a684df9996ffe5719e2818613b4177e0"
+  },
+  {
+    "path": "pagan-640.webp",
+    "bytes": 38196,
+    "sha256": "ef1be95dd58949ae32db283f1276e11459ccc25019df5e063a2533bba126ee1c"
+  },
+  {
+    "path": "pavandeep-1200.webp",
+    "bytes": 76334,
+    "sha256": "185f5b630b50576d2e03c2f795704648e8688f67c35e82dab05fb0aa49ddc322"
+  },
+  {
+    "path": "pavandeep-640.webp",
+    "bytes": 34086,
+    "sha256": "c5af8a5e1d22fa69bdc98b0bd5984aa9e8062a3bbb86ea624118f8261482abbc"
+  },
+  {
+    "path": "rachlin-1200.webp",
+    "bytes": 44886,
+    "sha256": "c61765458f679cfa490d674bc053821b04cc7c598efc6a41eb07d9ae1d466696"
+  },
+  {
+    "path": "rachlin-1800.webp",
+    "bytes": 78570,
+    "sha256": "a90597637c947b86ae7900630c2a37a278a20a09b669b118c1f283dcbb9c3828"
+  },
+  {
+    "path": "rachlin-640.webp",
+    "bytes": 18668,
+    "sha256": "c5dc9180c757558dd7887b3a43d1c99f011e005c3faccbb9b237016e39b47b7f"
+  },
+  {
+    "path": "review.css",
+    "bytes": 2565,
+    "sha256": "ff5d6dca2d1e74ba980c169dc58099e26dbfb645b04792b1eec6edfa495c9a35"
+  },
+  {
+    "path": "review.html",
+    "bytes": 24004,
+    "sha256": "00ce906c9459fc59dc494bda21dbcf4345fe5197a6178c6f36a08cc0e4b6370d"
+  },
+  {
+    "path": "review.js",
+    "bytes": 3093,
+    "sha256": "0546c0e9b219c2f658411f647198a4bfeda292ffa09bb44c55972f606ab084ba"
+  },
+  {
+    "path": "robots.txt",
+    "bytes": 26,
+    "sha256": "331ea9090db0c9f6f597bd9840fd5b171830f6e0b3ba1cb24dfa91f0c95aedc1"
+  },
+  {
+    "path": "shell.css",
+    "bytes": 1570,
+    "sha256": "dbfe71b640a2de95ed7ad4f5cf72cf2439fed38ba144d0391ad0e93e058f4925"
+  },
+  {
+    "path": "shortlist.csv",
+    "bytes": 4899,
+    "sha256": "eb788944778399b61572d2bfaf1bf087752d0fb60020711372fe83deedbc27e8"
+  },
+  {
+    "path": "social-card.png",
+    "bytes": 38549,
+    "sha256": "595c15353d52ab6152ba2d471a25afff252d1c9682a99b9307016752f84ff393"
+  },
+  {
+    "path": "social-card.svg",
+    "bytes": 884,
+    "sha256": "a0cbebbc25866b06aef6169975c9159142bfcbcef6f22d5a00b867c6ac970d4a"
+  },
+  {
+    "path": "soil-1200.webp",
+    "bytes": 79090,
+    "sha256": "59f75b44185814c45faf56ffb0585ca4b4fc3557fb2441b6b88b202239968e19"
+  },
+  {
+    "path": "soil-1800.webp",
+    "bytes": 160238,
+    "sha256": "6a427c326562b678089455cebda2d959ddd6bbd22601042419aac5a9d60f641d"
+  },
+  {
+    "path": "soil-640.webp",
+    "bytes": 30148,
+    "sha256": "8a1d7fb136287222e54bb3f2b4d0836b131496d5ab17ca89d53544c4b817cf24"
+  },
+  {
+    "path": "static.html",
+    "bytes": 27573,
+    "sha256": "b2be25bb5c49af2b3405afc2d4b0aa01cf26487fc3dbadbd93915764a77f6e3d"
+  }
+]
